@@ -1,0 +1,18 @@
+{
+  "name": "@groupgoki/memory-core",
+  "version": "2026.2.22",
+  "private": true,
+  "description": "GroupGoki core memory search plugin",
+  "type": "module",
+  "devDependencies": {
+    "groupgoki": "workspace:*"
+  },
+  "peerDependencies": {
+    "groupgoki": ">=2026.1.26"
+  },
+  "groupgoki": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

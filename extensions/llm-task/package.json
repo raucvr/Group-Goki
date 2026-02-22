@@ -1,0 +1,12 @@
+{
+  "name": "@groupgoki/llm-task",
+  "version": "2026.2.22",
+  "private": true,
+  "description": "GroupGoki JSON-only LLM task plugin",
+  "type": "module",
+  "groupgoki": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

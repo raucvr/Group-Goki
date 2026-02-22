@@ -1,0 +1,29 @@
+{
+  "id": "quant-sec",
+  "name": "Quant SEC",
+  "description": "SEC EDGAR integration for minute-level 10-K filing analysis with dynamic heartbeat escalation",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "userAgent": {
+        "type": "string",
+        "description": "SEC EDGAR requires User-Agent in format: 'CompanyName admin@company.com'"
+      },
+      "rateLimitRps": {
+        "type": "number",
+        "default": 8,
+        "description": "SEC EDGAR rate limit (max 10 req/sec, default 8 for safety margin)"
+      },
+      "deliveryChannel": {
+        "type": "string",
+        "description": "Channel to deliver analysis reports (e.g. telegram, discord, slack)"
+      },
+      "deliveryTo": {
+        "type": "string",
+        "description": "Recipient for report delivery (channel-specific format)"
+      }
+    },
+    "required": ["userAgent"]
+  }
+}

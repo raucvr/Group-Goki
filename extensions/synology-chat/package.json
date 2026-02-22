@@ -1,0 +1,29 @@
+{
+  "name": "@groupgoki/synology-chat",
+  "version": "2026.2.22",
+  "private": true,
+  "description": "Synology Chat channel plugin for GroupGoki",
+  "type": "module",
+  "devDependencies": {
+    "groupgoki": "workspace:*"
+  },
+  "groupgoki": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "synology-chat",
+      "label": "Synology Chat",
+      "selectionLabel": "Synology Chat (Webhook)",
+      "docsPath": "/channels/synology-chat",
+      "docsLabel": "synology-chat",
+      "blurb": "Connect your Synology NAS Chat to GroupGoki with full agent capabilities.",
+      "order": 90
+    },
+    "install": {
+      "npmSpec": "@groupgoki/synology-chat",
+      "localPath": "extensions/synology-chat",
+      "defaultChoice": "npm"
+    }
+  }
+}

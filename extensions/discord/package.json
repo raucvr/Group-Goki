@@ -1,0 +1,14 @@
+{
+  "name": "@groupgoki/discord",
+  "version": "2026.2.22",
+  "description": "GroupGoki Discord channel plugin",
+  "type": "module",
+  "devDependencies": {
+    "groupgoki": "workspace:*"
+  },
+  "groupgoki": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

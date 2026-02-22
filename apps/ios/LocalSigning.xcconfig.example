@@ -1,0 +1,14 @@
+// Copy to LocalSigning.xcconfig for personal local signing overrides.
+// This file is only an example and should stay committed.
+
+GROUPGOKI_CODE_SIGN_STYLE = Automatic
+GROUPGOKI_DEVELOPMENT_TEAM = P5Z8X89DJL
+
+GROUPGOKI_APP_BUNDLE_ID = ai.groupgoki.ios.test.mariano
+GROUPGOKI_SHARE_BUNDLE_ID = ai.groupgoki.ios.test.mariano.share
+GROUPGOKI_WATCH_APP_BUNDLE_ID = ai.groupgoki.ios.test.mariano.watchkitapp
+GROUPGOKI_WATCH_EXTENSION_BUNDLE_ID = ai.groupgoki.ios.test.mariano.watchkitapp.extension
+
+// Leave empty with automatic signing.
+GROUPGOKI_APP_PROFILE =
+GROUPGOKI_SHARE_PROFILE =

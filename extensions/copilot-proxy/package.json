@@ -1,0 +1,15 @@
+{
+  "name": "@groupgoki/copilot-proxy",
+  "version": "2026.2.22",
+  "private": true,
+  "description": "GroupGoki Copilot Proxy provider plugin",
+  "type": "module",
+  "devDependencies": {
+    "groupgoki": "workspace:*"
+  },
+  "groupgoki": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@groupgoki/mattermost",
+  "version": "2026.2.22",
+  "description": "GroupGoki Mattermost channel plugin",
+  "type": "module",
+  "devDependencies": {
+    "groupgoki": "workspace:*"
+  },
+  "groupgoki": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "mattermost",
+      "label": "Mattermost",
+      "selectionLabel": "Mattermost (plugin)",
+      "docsPath": "/channels/mattermost",
+      "docsLabel": "mattermost",
+      "blurb": "self-hosted Slack-style chat; install the plugin to enable.",
+      "order": 65
+    },
+    "install": {
+      "npmSpec": "@groupgoki/mattermost",
+      "localPath": "extensions/mattermost",
+      "defaultChoice": "npm"
+    }
+  }
+}
