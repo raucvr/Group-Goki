@@ -1,5 +1,5 @@
 import type { AgentToolResult } from "@mariozechner/pi-agent-core";
-import type { OpenClawConfig } from "../../config/config.js";
+import type { GroupGokiConfig } from "../../config/config.js";
 import { getChannelPlugin, listChannelPlugins } from "./index.js";
 import type { ChannelMessageActionContext, ChannelMessageActionName } from "./types.js";
 
@@ -14,7 +14,7 @@ function requiresTrustedRequesterSender(ctx: ChannelMessageActionContext): boole
   return Boolean(actions?.has(ctx.action) && ctx.toolContext);
 }
 
-export function listChannelMessageActions(cfg: OpenClawConfig): ChannelMessageActionName[] {
+export function listChannelMessageActions(cfg: GroupGokiConfig): ChannelMessageActionName[] {
   const actions = new Set<ChannelMessageActionName>(["send", "broadcast"]);
   for (const plugin of listChannelPlugins()) {
     const list = plugin.actions?.listActions?.({ cfg });
@@ -28,7 +28,7 @@ export function listChannelMessageActions(cfg: OpenClawConfig): ChannelMessageAc
   return Array.from(actions);
 }
 
-export function supportsChannelMessageButtons(cfg: OpenClawConfig): boolean {
+export function supportsChannelMessageButtons(cfg: GroupGokiConfig): boolean {
   for (const plugin of listChannelPlugins()) {
     if (plugin.actions?.supportsButtons?.({ cfg })) {
       return true;
@@ -38,7 +38,7 @@ export function supportsChannelMessageButtons(cfg: OpenClawConfig): boolean {
 }
 
 export function supportsChannelMessageButtonsForChannel(params: {
-  cfg: OpenClawConfig;
+  cfg: GroupGokiConfig;
   channel?: string;
 }): boolean {
   if (!params.channel) {
@@ -48,7 +48,7 @@ export function supportsChannelMessageButtonsForChannel(params: {
   return plugin?.actions?.supportsButtons?.({ cfg: params.cfg }) === true;
 }
 
-export function supportsChannelMessageCards(cfg: OpenClawConfig): boolean {
+export function supportsChannelMessageCards(cfg: GroupGokiConfig): boolean {
   for (const plugin of listChannelPlugins()) {
     if (plugin.actions?.supportsCards?.({ cfg })) {
       return true;
@@ -58,7 +58,7 @@ export function supportsChannelMessageCards(cfg: OpenClawConfig): boolean {
 }
 
 export function supportsChannelMessageCardsForChannel(params: {
-  cfg: OpenClawConfig;
+  cfg: GroupGokiConfig;
   channel?: string;
 }): boolean {
   if (!params.channel) {

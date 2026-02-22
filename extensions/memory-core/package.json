@@ -1,16 +1,16 @@
 {
-  "name": "@openclaw/memory-core",
+  "name": "@groupgoki/memory-core",
   "version": "2026.2.22",
   "private": true,
-  "description": "OpenClaw core memory search plugin",
+  "description": "GroupGoki core memory search plugin",
   "type": "module",
   "devDependencies": {
-    "openclaw": "workspace:*"
+    "groupgoki": "workspace:*"
   },
   "peerDependencies": {
-    "openclaw": ">=2026.1.26"
+    "groupgoki": ">=2026.1.26"
   },
-  "openclaw": {
+  "groupgoki": {
     "extensions": [
       "./index.ts"
     ]

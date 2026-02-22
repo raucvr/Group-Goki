@@ -6,7 +6,7 @@ import {
   MarkdownConfigSchema,
   ToolPolicySchema,
   requireOpenAllowFrom,
-} from "openclaw/plugin-sdk";
+} from "groupgoki/plugin-sdk";
 import { z } from "zod";
 
 export const NextcloudTalkRoomSchema = z

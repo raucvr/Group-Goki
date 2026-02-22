@@ -72,10 +72,10 @@ vi.mock("../sec-filing-parser.js", () => ({
   extractFinancialHighlights: vi.fn(() => ({ revenue: "$100B", netIncome: "$50B" })),
 }));
 
-import type { OpenClawPluginToolContext } from "../../../../src/plugins/types.js";
+import type { GroupGokiPluginToolContext } from "../../../../src/plugins/types.js";
 import { createSecTool } from "../sec-tool.js";
 
-const mockCtx = {} as OpenClawPluginToolContext;
+const mockCtx = {} as GroupGokiPluginToolContext;
 const pluginConfig = { userAgent: "TestCo test@test.com", rateLimitRps: 8 };
 
 describe("sec-tool", () => {

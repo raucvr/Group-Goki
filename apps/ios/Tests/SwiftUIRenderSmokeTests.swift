@@ -1,8 +1,8 @@
-import OpenClawKit
+import GroupGokiKit
 import SwiftUI
 import Testing
 import UIKit
-@testable import OpenClaw
+@testable import GroupGoki
 
 @Suite struct SwiftUIRenderSmokeTests {
     @MainActor private static func host(_ view: some View) -> UIWindow {
@@ -75,7 +75,7 @@ import UIKit
     }
 
     @Test @MainActor func voiceWakeToastBuildsAViewHierarchy() {
-        let root = VoiceWakeToast(command: "openclaw: do something")
+        let root = VoiceWakeToast(command: "groupgoki: do something")
         _ = Self.host(root)
     }
 }

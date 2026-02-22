@@ -135,10 +135,10 @@ describe("gateway-cli coverage", () => {
       expectedOutput: [
         "Gateway Discovery",
         "Found 1 gateway(s)",
-        "- Studio openclaw.internal.",
+        "- Studio groupgoki.internal.",
         "  tailnet: studio.tailnet.ts.net",
-        "  host: studio.openclaw.internal",
-        "  ws: ws://studio.openclaw.internal:18789",
+        "  host: studio.groupgoki.internal",
+        "  ws: ws://studio.groupgoki.internal:18789",
       ],
     },
   ])("registers gateway discover and prints $label", async ({ args, expectedOutput }) => {
@@ -146,10 +146,10 @@ describe("gateway-cli coverage", () => {
     discoverGatewayBeacons.mockClear();
     discoverGatewayBeacons.mockResolvedValueOnce([
       {
-        instanceName: "Studio (OpenClaw)",
+        instanceName: "Studio (GroupGoki)",
         displayName: "Studio",
-        domain: "openclaw.internal.",
-        host: "studio.openclaw.internal",
+        domain: "groupgoki.internal.",
+        host: "studio.groupgoki.internal",
         lanHost: "studio.local",
         tailnetDns: "studio.tailnet.ts.net",
         gatewayPort: 18789,
@@ -244,7 +244,7 @@ describe("gateway-cli coverage", () => {
   });
 
   it("uses env/config port when --port is omitted", async () => {
-    await withEnvOverride({ OPENCLAW_GATEWAY_PORT: "19001" }, async () => {
+    await withEnvOverride({ GROUPGOKI_GATEWAY_PORT: "19001" }, async () => {
       resetRuntimeCapture();
       startGatewayServer.mockClear();
 

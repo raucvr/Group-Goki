@@ -1,14 +1,14 @@
 // Copy to LocalSigning.xcconfig for personal local signing overrides.
 // This file is only an example and should stay committed.
 
-OPENCLAW_CODE_SIGN_STYLE = Automatic
-OPENCLAW_DEVELOPMENT_TEAM = P5Z8X89DJL
+GROUPGOKI_CODE_SIGN_STYLE = Automatic
+GROUPGOKI_DEVELOPMENT_TEAM = P5Z8X89DJL
 
-OPENCLAW_APP_BUNDLE_ID = ai.openclaw.ios.test.mariano
-OPENCLAW_SHARE_BUNDLE_ID = ai.openclaw.ios.test.mariano.share
-OPENCLAW_WATCH_APP_BUNDLE_ID = ai.openclaw.ios.test.mariano.watchkitapp
-OPENCLAW_WATCH_EXTENSION_BUNDLE_ID = ai.openclaw.ios.test.mariano.watchkitapp.extension
+GROUPGOKI_APP_BUNDLE_ID = ai.groupgoki.ios.test.mariano
+GROUPGOKI_SHARE_BUNDLE_ID = ai.groupgoki.ios.test.mariano.share
+GROUPGOKI_WATCH_APP_BUNDLE_ID = ai.groupgoki.ios.test.mariano.watchkitapp
+GROUPGOKI_WATCH_EXTENSION_BUNDLE_ID = ai.groupgoki.ios.test.mariano.watchkitapp.extension
 
 // Leave empty with automatic signing.
-OPENCLAW_APP_PROFILE =
-OPENCLAW_SHARE_PROFILE =
+GROUPGOKI_APP_PROFILE =
+GROUPGOKI_SHARE_PROFILE =

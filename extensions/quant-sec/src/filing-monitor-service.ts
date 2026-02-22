@@ -1,5 +1,5 @@
 import { callGatewayTool } from "../../../src/agents/tools/gateway.js";
-import type { OpenClawPluginService, OpenClawPluginServiceContext } from "../../../src/plugins/types.js";
+import type { GroupGokiPluginService, GroupGokiPluginServiceContext } from "../../../src/plugins/types.js";
 import { loadWatchlist, saveWatchlist, updateEntry } from "./store.js";
 import type { FilingWatchEntry, FilingWatchlist, WatchStatus } from "./types.js";
 import { cronJobName } from "./utils.js";
@@ -67,7 +67,7 @@ export function resolveDesiredState(entry: FilingWatchEntry, nowMs?: number): De
 async function createMonitorCronJob(
   ticker: string,
   intervalMs: number,
-  logger?: OpenClawPluginServiceContext["logger"],
+  logger?: GroupGokiPluginServiceContext["logger"],
 ): Promise<string | undefined> {
   try {
     const job = {
@@ -97,7 +97,7 @@ async function createMonitorCronJob(
 async function updateMonitorCronJob(
   jobId: string,
   intervalMs: number,
-  logger?: OpenClawPluginServiceContext["logger"],
+  logger?: GroupGokiPluginServiceContext["logger"],
 ): Promise<void> {
   try {
     await callGatewayTool("cron.update", { timeoutMs: 30_000 }, {
@@ -111,7 +111,7 @@ async function updateMonitorCronJob(
 
 async function removeMonitorCronJob(
   jobId: string,
-  logger?: OpenClawPluginServiceContext["logger"],
+  logger?: GroupGokiPluginServiceContext["logger"],
 ): Promise<void> {
   try {
     await callGatewayTool("cron.remove", { timeoutMs: 30_000 }, { jobId });
@@ -120,7 +120,7 @@ async function removeMonitorCronJob(
   }
 }
 
-async function checkEscalation(stateDir: string, logger?: OpenClawPluginServiceContext["logger"]): Promise<void> {
+async function checkEscalation(stateDir: string, logger?: GroupGokiPluginServiceContext["logger"]): Promise<void> {
   let watchlist: FilingWatchlist;
   try {
     watchlist = await loadWatchlist(stateDir);
@@ -181,13 +181,13 @@ async function checkEscalation(stateDir: string, logger?: OpenClawPluginServiceC
   }
 }
 
-export function createFilingMonitorService(): OpenClawPluginService {
+export function createFilingMonitorService(): GroupGokiPluginService {
   let timer: ReturnType<typeof setInterval> | undefined;
 
   return {
     id: "quant-sec-monitor",
 
-    start: async (ctx: OpenClawPluginServiceContext) => {
+    start: async (ctx: GroupGokiPluginServiceContext) => {
       const stateDir = ctx.stateDir;
       const logger = ctx.logger;
 
@@ -204,7 +204,7 @@ export function createFilingMonitorService(): OpenClawPluginService {
       }, CHECK_INTERVAL_MS);
     },
 
-    stop: async (ctx: OpenClawPluginServiceContext) => {
+    stop: async (ctx: GroupGokiPluginServiceContext) => {
       if (timer) {
         clearInterval(timer);
         timer = undefined;

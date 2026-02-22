@@ -7,7 +7,7 @@ import {
   setAccountEnabledInConfigSection,
   deleteAccountFromConfigSection,
   type ChannelPlugin,
-} from "openclaw/plugin-sdk";
+} from "groupgoki/plugin-sdk";
 import {
   listIrcAccountIds,
   resolveDefaultIrcAccountId,

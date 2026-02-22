@@ -1,9 +1,9 @@
-import type { OpenClawConfig } from "../config/config.js";
+import type { GroupGokiConfig } from "../config/config.js";
 
 export function applyOnboardingLocalWorkspaceConfig(
-  baseConfig: OpenClawConfig,
+  baseConfig: GroupGokiConfig,
   workspaceDir: string,
-): OpenClawConfig {
+): GroupGokiConfig {
   return {
     ...baseConfig,
     agents: {

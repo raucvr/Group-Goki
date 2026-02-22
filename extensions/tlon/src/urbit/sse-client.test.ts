@@ -1,4 +1,4 @@
-import type { LookupFn } from "openclaw/plugin-sdk";
+import type { LookupFn } from "groupgoki/plugin-sdk";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { UrbitSSEClient } from "./sse-client.js";
 

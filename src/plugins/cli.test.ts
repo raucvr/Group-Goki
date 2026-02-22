@@ -7,7 +7,7 @@ const mocks = vi.hoisted(() => ({
 }));
 
 vi.mock("./loader.js", () => ({
-  loadOpenClawPlugins: () => ({
+  loadGroupGokiPlugins: () => ({
     cliRegistrars: [
       {
         pluginId: "memory-core",

@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=openclaw-sandbox:bookworm-slim
+ARG BASE_IMAGE=groupgoki-sandbox:bookworm-slim
 FROM ${BASE_IMAGE}
 
 USER root

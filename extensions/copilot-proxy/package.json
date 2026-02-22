@@ -1,13 +1,13 @@
 {
-  "name": "@openclaw/copilot-proxy",
+  "name": "@groupgoki/copilot-proxy",
   "version": "2026.2.22",
   "private": true,
-  "description": "OpenClaw Copilot Proxy provider plugin",
+  "description": "GroupGoki Copilot Proxy provider plugin",
   "type": "module",
   "devDependencies": {
-    "openclaw": "workspace:*"
+    "groupgoki": "workspace:*"
   },
-  "openclaw": {
+  "groupgoki": {
     "extensions": [
       "./index.ts"
     ]

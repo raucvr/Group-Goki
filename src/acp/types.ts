@@ -28,7 +28,7 @@ export type AcpServerOptions = {
 };
 
 export const ACP_AGENT_INFO = {
-  name: "openclaw-acp",
-  title: "OpenClaw ACP Gateway",
+  name: "groupgoki-acp",
+  title: "GroupGoki ACP Gateway",
   version: VERSION,
 };

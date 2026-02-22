@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import { describe, expect, it, vi } from "vitest";
-import type { OpenClawConfig } from "../config/config.js";
+import type { GroupGokiConfig } from "../config/config.js";
 import { resolveMainSessionKey } from "../config/sessions.js";
 import { runHeartbeatOnce, type HeartbeatDeps } from "./heartbeat-runner.js";
 import { installHeartbeatRunnerTestRuntime } from "./heartbeat-runner.test-harness.js";
@@ -18,7 +18,7 @@ describe("resolveHeartbeatIntervalMs", () => {
     heartbeat: Record<string, unknown>;
     channels: Record<string, unknown>;
     messages?: Record<string, unknown>;
-  }): OpenClawConfig {
+  }): GroupGokiConfig {
     return {
       agents: {
         defaults: {
@@ -34,7 +34,7 @@ describe("resolveHeartbeatIntervalMs", () => {
 
   async function seedMainSession(
     storePath: string,
-    cfg: OpenClawConfig,
+    cfg: GroupGokiConfig,
     session: {
       sessionId?: string;
       updatedAt?: number;
@@ -145,7 +145,7 @@ describe("resolveHeartbeatIntervalMs", () => {
     storePath: string;
     heartbeat?: Record<string, unknown>;
     visibility?: Record<string, unknown>;
-  }): OpenClawConfig {
+  }): GroupGokiConfig {
     return createHeartbeatConfig({
       tmpDir: params.tmpDir,
       storePath: params.storePath,
@@ -168,7 +168,7 @@ describe("resolveHeartbeatIntervalMs", () => {
     storePath: string;
     heartbeat?: Record<string, unknown>;
     visibility?: Record<string, unknown>;
-  }): Promise<OpenClawConfig> {
+  }): Promise<GroupGokiConfig> {
     const cfg = createWhatsAppHeartbeatConfig(params);
     await seedMainSession(params.storePath, cfg, {
       lastChannel: "whatsapp",
@@ -250,8 +250,8 @@ describe("resolveHeartbeatIntervalMs", () => {
         tmpDir,
         storePath,
         replySpy,
-        replyText: "[openclaw] HEARTBEAT_OK all good",
-        messages: { responsePrefix: "[openclaw]" },
+        replyText: "[groupgoki] HEARTBEAT_OK all good",
+        messages: { responsePrefix: "[groupgoki]" },
       });
 
       expect(sendTelegram).not.toHaveBeenCalled();

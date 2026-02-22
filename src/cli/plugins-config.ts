@@ -1,10 +1,10 @@
-import type { OpenClawConfig } from "../config/config.js";
+import type { GroupGokiConfig } from "../config/config.js";
 
 export function setPluginEnabledInConfig(
-  config: OpenClawConfig,
+  config: GroupGokiConfig,
   pluginId: string,
   enabled: boolean,
-): OpenClawConfig {
+): GroupGokiConfig {
   return {
     ...config,
     plugins: {

@@ -1,4 +1,4 @@
-import OpenClawKit
+import GroupGokiKit
 import SwiftUI
 
 struct ScreenTab: View {

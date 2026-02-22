@@ -6,7 +6,7 @@ import {
   jsonResult,
   readStringParam,
 } from "../../../src/agents/tools/common.js";
-import type { OpenClawPluginToolContext } from "../../../src/plugins/types.js";
+import type { GroupGokiPluginToolContext } from "../../../src/plugins/types.js";
 import { resolvePluginConfig } from "./config.js";
 import { SecEdgarClient } from "./sec-edgar-client.js";
 import { extractFinancialHighlights, extractKeySections, parse10KSections } from "./sec-filing-parser.js";
@@ -30,7 +30,7 @@ const SecToolSchema = Type.Object({
 });
 
 export function createSecTool(
-  _ctx: OpenClawPluginToolContext,
+  _ctx: GroupGokiPluginToolContext,
   pluginConfig?: Record<string, unknown>,
 ): AnyAgentTool {
   // Client cache scoped to this tool instance (not module-level)

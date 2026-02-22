@@ -1,7 +1,7 @@
 import AVFAudio
 import Foundation
 import Observation
-import OpenClawKit
+import GroupGokiKit
 import Speech
 import SwabbleKit
 

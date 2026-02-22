@@ -1,12 +1,12 @@
-import type { OpenClawConfig } from "../config/config.js";
+import type { GroupGokiConfig } from "../config/config.js";
 import type { PluginInstallRecord } from "../config/types.plugins.js";
 
 export type PluginInstallUpdate = PluginInstallRecord & { pluginId: string };
 
 export function recordPluginInstall(
-  cfg: OpenClawConfig,
+  cfg: GroupGokiConfig,
   update: PluginInstallUpdate,
-): OpenClawConfig {
+): GroupGokiConfig {
   const { pluginId, ...record } = update;
   const installs = {
     ...cfg.plugins?.installs,

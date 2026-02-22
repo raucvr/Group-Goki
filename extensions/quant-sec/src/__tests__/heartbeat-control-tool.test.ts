@@ -75,11 +75,11 @@ vi.mock("../../../../src/logging/subsystem.js", () => ({
 }));
 
 import { callGatewayTool } from "../../../../src/agents/tools/gateway.js";
-import type { OpenClawPluginToolContext } from "../../../../src/plugins/types.js";
+import type { GroupGokiPluginToolContext } from "../../../../src/plugins/types.js";
 import { getEntry, loadWatchlist, saveWatchlist, updateEntry } from "../store.js";
 import { createHeartbeatControlTool } from "../heartbeat-control-tool.js";
 
-const mockCtx = {} as OpenClawPluginToolContext;
+const mockCtx = {} as GroupGokiPluginToolContext;
 
 function emptyWatchlist() {
   return { version: 1 as const, entries: [] as const, updatedAt: new Date().toISOString() };

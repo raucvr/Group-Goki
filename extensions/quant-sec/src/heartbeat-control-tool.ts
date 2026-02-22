@@ -13,7 +13,7 @@ import {
   type GatewayCallOptions,
 } from "../../../src/agents/tools/gateway.js";
 import { createSubsystemLogger } from "../../../src/logging/subsystem.js";
-import type { OpenClawPluginToolContext } from "../../../src/plugins/types.js";
+import type { GroupGokiPluginToolContext } from "../../../src/plugins/types.js";
 import { getEntry, loadWatchlist, saveWatchlist, updateEntry } from "./store.js";
 import { CRON_JOB_PREFIX, cronJobName, resolveStateDir } from "./utils.js";
 
@@ -39,7 +39,7 @@ const HeartbeatControlToolSchema = Type.Object({
   ),
 });
 
-export function createHeartbeatControlTool(_ctx: OpenClawPluginToolContext): AnyAgentTool {
+export function createHeartbeatControlTool(_ctx: GroupGokiPluginToolContext): AnyAgentTool {
   const stateDir = resolveStateDir();
 
   return {

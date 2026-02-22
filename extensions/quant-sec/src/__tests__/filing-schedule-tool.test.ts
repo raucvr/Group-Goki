@@ -68,12 +68,12 @@ vi.mock("../utils.js", () => ({
   resolveStateDir: () => "/mock/state",
 }));
 
-import type { OpenClawPluginToolContext } from "../../../../src/plugins/types.js";
+import type { GroupGokiPluginToolContext } from "../../../../src/plugins/types.js";
 import type { FilingWatchEntry, FilingWatchlist } from "../types.js";
 import { addEntry, getEntry, loadWatchlist, removeEntry, saveWatchlist, updateEntry } from "../store.js";
 import { createFilingScheduleTool } from "../filing-schedule-tool.js";
 
-const mockCtx = {} as OpenClawPluginToolContext;
+const mockCtx = {} as GroupGokiPluginToolContext;
 const pluginConfig = { userAgent: "TestCo test@test.com", rateLimitRps: 8 };
 
 function emptyWatchlist(): FilingWatchlist {

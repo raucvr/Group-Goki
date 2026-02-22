@@ -1,12 +1,12 @@
 {
-  "name": "@openclaw/discord",
+  "name": "@groupgoki/discord",
   "version": "2026.2.22",
-  "description": "OpenClaw Discord channel plugin",
+  "description": "GroupGoki Discord channel plugin",
   "type": "module",
   "devDependencies": {
-    "openclaw": "workspace:*"
+    "groupgoki": "workspace:*"
   },
-  "openclaw": {
+  "groupgoki": {
     "extensions": [
       "./index.ts"
     ]

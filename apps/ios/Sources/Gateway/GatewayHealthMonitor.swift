@@ -1,5 +1,5 @@
 import Foundation
-import OpenClawKit
+import GroupGokiKit
 
 @MainActor
 final class GatewayHealthMonitor {

@@ -1,10 +1,10 @@
 {
-  "name": "@openclaw/quant-sec",
+  "name": "@groupgoki/quant-sec",
   "version": "2026.2.22",
   "private": true,
   "description": "SEC EDGAR filing monitor for minute-level quant trading analysis",
   "type": "module",
-  "openclaw": {
+  "groupgoki": {
     "extensions": [
       "./index.ts"
     ]

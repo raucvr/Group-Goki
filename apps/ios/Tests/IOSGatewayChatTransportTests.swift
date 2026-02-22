@@ -1,6 +1,6 @@
-import OpenClawKit
+import GroupGokiKit
 import Testing
-@testable import OpenClaw
+@testable import GroupGoki
 
 @Suite struct IOSGatewayChatTransportTests {
     @Test func requestsFailFastWhenGatewayNotConnected() async {

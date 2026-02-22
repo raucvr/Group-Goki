@@ -1,4 +1,4 @@
-import type { ChannelDirectoryEntry } from "openclaw/plugin-sdk";
+import type { ChannelDirectoryEntry } from "groupgoki/plugin-sdk";
 import {
   escapeOData,
   fetchGraphJson,

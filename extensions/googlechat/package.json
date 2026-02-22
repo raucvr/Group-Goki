@@ -1,19 +1,19 @@
 {
-  "name": "@openclaw/googlechat",
+  "name": "@groupgoki/googlechat",
   "version": "2026.2.22",
   "private": true,
-  "description": "OpenClaw Google Chat channel plugin",
+  "description": "GroupGoki Google Chat channel plugin",
   "type": "module",
   "dependencies": {
     "google-auth-library": "^10.5.0"
   },
   "devDependencies": {
-    "openclaw": "workspace:*"
+    "groupgoki": "workspace:*"
   },
   "peerDependencies": {
-    "openclaw": ">=2026.1.26"
+    "groupgoki": ">=2026.1.26"
   },
-  "openclaw": {
+  "groupgoki": {
     "extensions": [
       "./index.ts"
     ],
@@ -32,7 +32,7 @@
       "order": 55
     },
     "install": {
-      "npmSpec": "@openclaw/googlechat",
+      "npmSpec": "@groupgoki/googlechat",
       "localPath": "extensions/googlechat",
       "defaultChoice": "npm"
     }

@@ -210,12 +210,12 @@ describe("SecEdgarClient (mocked fetch)", () => {
   });
 });
 
-// Live API tests (run with OPENCLAW_LIVE_TEST=1)
-const isLive = process.env.OPENCLAW_LIVE_TEST === "1";
+// Live API tests (run with GROUPGOKI_LIVE_TEST=1)
+const isLive = process.env.GROUPGOKI_LIVE_TEST === "1";
 
 describe.skipIf(!isLive)("SecEdgarClient (live)", () => {
   const client = new SecEdgarClient({
-    userAgent: process.env.SEC_USER_AGENT ?? "OpenClawTest test@openclaw.dev",
+    userAgent: process.env.SEC_USER_AGENT ?? "GroupGokiTest test@groupgoki.dev",
     rateLimitRps: 5,
   });
 

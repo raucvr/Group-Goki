@@ -6,7 +6,7 @@ import {
   jsonResult,
   readStringParam,
 } from "../../../src/agents/tools/common.js";
-import type { OpenClawPluginToolContext } from "../../../src/plugins/types.js";
+import type { GroupGokiPluginToolContext } from "../../../src/plugins/types.js";
 import { resolvePluginConfig } from "./config.js";
 import { SecEdgarClient } from "./sec-edgar-client.js";
 import { addEntry, getEntry, loadWatchlist, removeEntry, saveWatchlist, updateEntry } from "./store.js";
@@ -62,7 +62,7 @@ function timeUntilFiling(entry: FilingWatchEntry): string {
 }
 
 export function createFilingScheduleTool(
-  _ctx: OpenClawPluginToolContext,
+  _ctx: GroupGokiPluginToolContext,
   pluginConfig?: Record<string, unknown>,
 ): AnyAgentTool {
   const stateDir = resolveStateDir();

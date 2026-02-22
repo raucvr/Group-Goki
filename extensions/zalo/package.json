@@ -1,15 +1,15 @@
 {
-  "name": "@openclaw/zalo",
+  "name": "@groupgoki/zalo",
   "version": "2026.2.22",
-  "description": "OpenClaw Zalo channel plugin",
+  "description": "GroupGoki Zalo channel plugin",
   "type": "module",
   "dependencies": {
     "undici": "7.22.0"
   },
   "devDependencies": {
-    "openclaw": "workspace:*"
+    "groupgoki": "workspace:*"
   },
-  "openclaw": {
+  "groupgoki": {
     "extensions": [
       "./index.ts"
     ],
@@ -27,7 +27,7 @@
       "quickstartAllowFrom": true
     },
     "install": {
-      "npmSpec": "@openclaw/zalo",
+      "npmSpec": "@groupgoki/zalo",
       "localPath": "extensions/zalo",
       "defaultChoice": "npm"
     }

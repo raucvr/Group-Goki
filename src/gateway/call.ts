@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import type { OpenClawConfig } from "../config/config.js";
+import type { GroupGokiConfig } from "../config/config.js";
 import {
   loadConfig,
   resolveConfigPath,
@@ -28,7 +28,7 @@ type CallGatewayBaseOptions = {
   token?: string;
   password?: string;
   tlsFingerprint?: string;
-  config?: OpenClawConfig;
+  config?: GroupGokiConfig;
   method: string;
   params?: unknown;
   expectFinal?: boolean;
@@ -106,7 +106,7 @@ export function ensureExplicitGatewayAuth(params: {
 }
 
 export function buildGatewayConnectionDetails(
-  options: { config?: OpenClawConfig; url?: string; configPath?: string } = {},
+  options: { config?: GroupGokiConfig; url?: string; configPath?: string } = {},
 ): GatewayConnectionDetails {
   const config = options.config ?? loadConfig();
   const configPath =
@@ -181,7 +181,7 @@ type GatewayRemoteSettings = {
 };
 
 type ResolvedGatewayCallContext = {
-  config: OpenClawConfig;
+  config: GroupGokiConfig;
   configPath: string;
   isRemoteMode: boolean;
   remote?: GatewayRemoteSettings;
@@ -246,14 +246,14 @@ function resolveGatewayCredentials(context: ResolvedGatewayCallContext): {
     (!context.urlOverride
       ? context.isRemoteMode
         ? trimToUndefined(context.remote?.token)
-        : trimToUndefined(process.env.OPENCLAW_GATEWAY_TOKEN) ||
+        : trimToUndefined(process.env.GROUPGOKI_GATEWAY_TOKEN) ||
           trimToUndefined(process.env.CLAWDBOT_GATEWAY_TOKEN) ||
           trimToUndefined(authToken)
       : undefined);
   const password =
     context.explicitAuth.password ||
     (!context.urlOverride
-      ? trimToUndefined(process.env.OPENCLAW_GATEWAY_PASSWORD) ||
+      ? trimToUndefined(process.env.GROUPGOKI_GATEWAY_PASSWORD) ||
         trimToUndefined(process.env.CLAWDBOT_GATEWAY_PASSWORD) ||
         (context.isRemoteMode
           ? trimToUndefined(context.remote?.password)

@@ -4,7 +4,7 @@ import {
   parseChatTargetPrefixesOrThrow,
   resolveServicePrefixedAllowTarget,
   resolveServicePrefixedTarget,
-} from "openclaw/plugin-sdk";
+} from "groupgoki/plugin-sdk";
 
 export type BlueBubblesService = "imessage" | "sms" | "auto";
 

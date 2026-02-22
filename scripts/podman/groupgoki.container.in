@@ -1,0 +1,26 @@
+# GroupGoki gateway — Podman Quadlet (rootless)
+# Installed by setup-podman.sh into groupgoki's ~/.config/containers/systemd/
+# {{GROUPGOKI_HOME}} is replaced at install time.
+
+[Unit]
+Description=GroupGoki gateway (rootless Podman)
+
+[Container]
+Image=groupgoki:local
+ContainerName=groupgoki
+UserNS=keep-id
+Volume={{GROUPGOKI_HOME}}/.groupgoki:/home/node/.groupgoki
+EnvironmentFile={{GROUPGOKI_HOME}}/.groupgoki/.env
+Environment=HOME=/home/node
+Environment=TERM=xterm-256color
+PublishPort=18789:18789
+PublishPort=18790:18790
+Pull=never
+Exec=node dist/index.js gateway --bind lan --port 18789
+
+[Service]
+TimeoutStartSec=300
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

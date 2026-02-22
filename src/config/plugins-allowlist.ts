@@ -1,6 +1,6 @@
-import type { OpenClawConfig } from "./config.js";
+import type { GroupGokiConfig } from "./config.js";
 
-export function ensurePluginAllowlisted(cfg: OpenClawConfig, pluginId: string): OpenClawConfig {
+export function ensurePluginAllowlisted(cfg: GroupGokiConfig, pluginId: string): GroupGokiConfig {
   const allow = cfg.plugins?.allow;
   if (!Array.isArray(allow) || allow.includes(pluginId)) {
     return cfg;
