@@ -200,7 +200,7 @@
     "@types/node": "^25.3.0",
     "@types/qrcode-terminal": "^0.12.2",
     "@types/ws": "^8.18.1",
-    "@typescript/native-preview": "7.0.0-dev.20260221.1",
+    "@typescript/native-preview": "7.0.0-dev.20260301.1",
     "@vitest/coverage-v8": "^4.0.18",
     "lit": "^3.3.2",
     "oxfmt": "0.34.0",
