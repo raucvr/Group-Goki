@@ -4,7 +4,7 @@
   "description": "GroupGoki voice-call plugin",
   "type": "module",
   "dependencies": {
-    "@sinclair/typebox": "0.34.48",
+    "@sinclair/typebox": "0.34.49",
     "ws": "^8.19.0",
     "zod": "^4.3.6"
   },
